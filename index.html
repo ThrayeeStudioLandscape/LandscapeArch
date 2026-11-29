@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Thrayee Studio — landscape architecture and outdoor design portfolio." />
+  <title>Thrayee Studio | Landscape Architecture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#182019; --cream:#f3f0e8; --sage:#a8b09e; --green:#314436; --line:rgba(24,32,25,.16); }
+    * { box-sizing:border-box; } html { scroll-behavior:smooth; }
+    body { margin:0; font-family:"DM Sans",sans-serif; color:var(--ink); background:var(--cream); }
+    a { color:inherit; text-decoration:none; }
+    nav { height:88px; display:flex; align-items:center; justify-content:space-between; padding:0 5vw; position:absolute; z-index:10; width:100%; }
+    .brand img { height:50px; width:auto; }
+    .navlinks { display:flex; gap:32px; font-size:14px; }
+    .navlinks a { padding:8px 0; border-bottom:1px solid transparent; }
+    .navlinks a:hover { border-color:var(--cream); }
+    .hero { height:min(820px,92vh); min-height:620px; position:relative; display:flex; align-items:flex-end; overflow:hidden; color:white; }
+    .hero::before { content:""; position:absolute; inset:0; background:url("ThrayeeStudioEntrance.png") center/cover; transform:scale(1.01); }
+    .hero::after { content:""; position:absolute; inset:0; background:linear-gradient(90deg,rgba(13,22,15,.64),rgba(13,22,15,.08) 70%), linear-gradient(0deg,rgba(13,22,15,.45),transparent 55%); }
+    .hero-content { position:relative; z-index:2; padding:0 7vw 8vh; max-width:760px; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.18em; font-size:12px; font-weight:600; margin-bottom:18px; }
+    h1 { font-family:"Manrope",sans-serif; font-size:clamp(48px,7vw,96px); line-height:.94; letter-spacing:-.055em; margin:0 0 26px; }
+    .hero p { max-width:520px; font-size:17px; line-height:1.7; }
+    .button { display:inline-flex; margin-top:18px; padding:14px 20px; border:1px solid rgba(255,255,255,.7); border-radius:2px; font-size:14px; }
+    section { padding:110px 5vw; }
+    .intro { display:grid; grid-template-columns:1fr 1.35fr; gap:8vw; align-items:start; }
+    .intro h2,.section-head h2 { font-family:"Manrope",sans-serif; font-size:clamp(38px,5vw,64px); line-height:1.05; letter-spacing:-.045em; margin:0; }
+    .intro-copy { font-size:20px; line-height:1.65; max-width:680px; }
+    .intro-copy p { margin-top:0; }
+    .work { background:#dce0d3; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; margin-bottom:42px; }
+    .section-head span { font-size:13px; text-transform:uppercase; letter-spacing:.12em; }
+    .project-grid { display:grid; grid-template-columns:repeat(12,1fr); gap:22px; }
+    .project { grid-column:span 6; margin-bottom:24px; }
+    .project:nth-child(3n+1) { grid-column:span 7; }
+    .project:nth-child(3n+2) { grid-column:span 5; }
+    .project img { width:100%; height:520px; object-fit:cover; display:block; background:#bcc3b4; transition:transform .5s ease; }
+    .project:nth-child(even) img { height:430px; }
+    .image-wrap { overflow:hidden; }
+    .project:hover img { transform:scale(1.025); }
+    .project-meta { display:flex; justify-content:space-between; padding-top:14px; }
+    .project-meta h3 { margin:0; font-family:"Manrope",sans-serif; font-size:20px; }
+    .project-meta span { font-size:13px; opacity:.65; }
+    .about { display:grid; grid-template-columns:1fr 1fr; min-height:620px; padding:0; background:var(--green); color:white; }
+    .about-image { background:url("ThrayeeStudioInteriorView.jpeg") center/cover; min-height:620px; }
+    .about-copy { display:flex; flex-direction:column; justify-content:center; padding:8vw; }
+    .about-copy h2 { font-family:"Manrope",sans-serif; font-size:clamp(42px,5vw,68px); line-height:1.02; letter-spacing:-.05em; margin:14px 0 28px; }
+    .about-copy p { line-height:1.75; max-width:560px; }
+    footer { background:#162018; color:white; padding:70px 5vw 35px; }
+    .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr; gap:40px; }
+    footer h2 { font-family:"Manrope"; font-size:42px; margin:0 0 18px; }
+    footer a { opacity:.75; }
+    .copyright { border-top:1px solid rgba(255,255,255,.14); margin-top:60px; padding-top:24px; font-size:12px; opacity:.55; }
+    @media(max-width:800px) { nav { height:72px; } .navlinks { display:none; } .hero { min-height:680px; } .hero-content { padding:0 6vw 7vh; } .intro,.about { grid-template-columns:1fr; } section { padding:78px 6vw; } .intro-copy { font-size:17px; } .project { grid-column:span 12!important; } .project img,.project:nth-child(even) img { height:390px; } .about-image { min-height:420px; } .footer-grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <a class="brand" href="#"><img src="Logo/logo-navbar.png" alt="Thrayee Studio"></a>
+    <div class="navlinks"><a href="#work">Projects</a><a href="#about">Studio</a><a href="#contact">Contact</a></div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <div class="eyebrow">Landscape Architecture &amp; Garden Design</div>
+      <h1>Spaces shaped by nature.</h1>
+      <p>Creating considered outdoor environments that bring architecture, landscape and everyday life into balance.</p>
+      <a class="button" href="#work">Explore our work</a>
+    </div>
+  </header>
+
+  <section class="intro" id="studio">
+    <h2>Outdoor spaces,<br>made meaningful.</h2>
+    <div class="intro-copy"><p>Thrayee Studio creates expressive landscapes for residences, farms and communities. We blend thoughtful planning, natural textures and enduring materials to design places that feel grounded and deeply personal.</p></div>
+  </section>
+
+  <section class="work" id="work">
+    <div class="section-head"><h2>Selected work</h2><span>2024 — 2026</span></div>
+    <div class="project-grid">
+      <article class="project"><div class="image-wrap"><img src="Projects/HKR%20Residence/Tropical%20Modern%20Garden%20Retreat.png" alt="HKR Residence"></div><div class="project-meta"><h3>HKR Residence</h3><span>Residential</span></div></article>
+      <article class="project"><div class="image-wrap"><img src="Projects/Mr.RK%20Ranch%20Farmhouse/1.jpg" alt="Mr RK Ranch Farmhouse"></div><div class="project-meta"><h3>Mr. RK Ranch Farmhouse</h3><span>Farmhouse</span></div></article>
+      <article class="project"><div class="image-wrap"><img src="Projects/MTK%20Residency/78736a1c-c88b-44ee-9ee8-dc34616a3164.png" alt="MTK Residency"></div><div class="project-meta"><h3>MTK Residency</h3><span>Residential</span></div></article>
+      <article class="project"><div class="image-wrap"><img src="Projects/GMR%20%E2%80%93%20Gulmohar%20Residency/0150b4a9-6d4f-4265-9343-c723bd045c6f.png" alt="GMR Gulmohar Residency"></div><div class="project-meta"><h3>GMR – Gulmohar Residency</h3><span>Residential</span></div></article>
+      <article class="project"><div class="image-wrap"><img src="Projects/STMT%20gated%20community/4549bead-8594-468f-ad7c-e4ae109c7481.png" alt="STMT gated community"></div><div class="project-meta"><h3>STMT Gated Community</h3><span>Community</span></div></article>
+      <article class="project"><div class="image-wrap"><img src="Projects/Mr.Pandari%20Residence/0819139b-252e-4713-af5a-dca493e9aed1.png" alt="Mr Pandari Residence"></div><div class="project-meta"><h3>Mr. Pandari Residence</h3><span>Residential</span></div></article>
+      <article class="project"><div class="image-wrap"><img src="Projects/Mr.Reddy/01eab4ffa82a56df0a1c742edf2a73ee.jpg" alt="Mr Reddy residence"></div><div class="project-meta"><h3>Mr. Reddy</h3><span>Residential</span></div></article>
+      <article class="project"><div class="image-wrap"><img src="Projects/Ranch%20FH%20(Anchor%20Ravi)/0d7b16eb-724f-4c26-b280-6556761fff59.png" alt="Ranch FH Anchor Ravi"></div><div class="project-meta"><h3>Ranch FH — Anchor Ravi</h3><span>Farmhouse</span></div></article>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about-image"></div>
+    <div class="about-copy"><div class="eyebrow">The studio</div><h2>Designing with the land.</h2><p>Our practice focuses on the relationship between built form and landscape. From first concept to final planting, every decision is guided by climate, context and the lives that unfold within the space.</p></div>
+  </section>
+
+  <footer id="contact">
+    <div class="footer-grid">
+      <div><h2>Let’s create together.</h2><a href="mailto:studio@thrayee.com">studio@thrayee.com</a></div>
+      <div><strong>Studio</strong><br><br><a href="#work">Projects</a><br><br><a href="#about">About</a></div>
+      <div><strong>Follow</strong><br><br><a href="https://instagram.com" target="_blank">Instagram</a></div>
+    </div>
+    <div class="copyright">© 2026 Thrayee Studio. All rights reserved.</div>
+  </footer>
+</body>
+</html>
